@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Testing / type checking
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project artifacts
+artifacts/
+data/raw/
+data/processed/
+*.parquet
+*.sqlite
+*.db
+*.joblib
+*.pkl
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+credentials.yaml
+secrets.yaml
+
+# Private notes
+*.private.md
+.private-notes/
+.claude/
+
+# AI-assistant artifacts / internal planning — never publish
+CLAUDE.md
