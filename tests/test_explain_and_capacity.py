@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-import pytest
 
 from hds.modeling.capacity import capacity_curve
 from hds.modeling.explain import Explanation, reason_codes

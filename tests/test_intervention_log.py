@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import pandas as pd
-import pytest
 
 from hds.serving.intervention_log import InterventionLog
 
